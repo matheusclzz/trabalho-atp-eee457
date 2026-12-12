@@ -1,0 +1,11 @@
+Considere o sistema de stb65 barras.
+1. Comum a todos os grupos (até 3 pessoas)
+Considere o circuito de 330 km (Ibiuna-Bateias). Coloque os dois circuitos de 500 kV no mesmo corredor com 40m de separação entre os eixos da torre.
+A) Supondo inicialmente que ambos os circuitos tenham a transposição no mesmo sentido
+I. Com um circuito em operação faça a energização do segundo circuito
+II. Suponha um curto circuito-no meio da linha, e que o mesmo é interrompido em 100ms, pela abertura dos disjuntores nos terminais da linha com defeito. Obtenha as tensões nos terminais da linha durante a abertura e as tensões induzidas no circuito sem defeito.
+B) Supondo que os circuitos possuem ciclos de transposição distintos, repita os itens I e II
+C) supondo que ao invés de circuitos próximos seja empregado um circuito duplo refaça os itens A e B
+D) troque os circuitos em A por dois circuitos com 6 condutores por fase e com elevada potência natural e repita o item A
+
+Para o circuito duplo use a configuração 500CDV4

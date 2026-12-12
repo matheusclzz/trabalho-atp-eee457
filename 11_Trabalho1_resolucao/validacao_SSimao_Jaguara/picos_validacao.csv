@@ -1,0 +1,13 @@
+caso,terminal,no,fase,pico_V,pico_pu,t_pico_ms,ref_pu,dif_pu
+A,fonte,SSIMA,A,536442.8,1.314,19.26,,
+A,fonte,SSIMB,B,-584754.6,1.432,31.12,,
+A,fonte,SSIMC,C,-572512.0,1.402,19.34,,
+A,aberto,JAABRA,A,-923510.0,2.262,23.02,2.26,0.0
+A,aberto,JAABRB,B,-899077.6,2.202,30.38,2.2,0.0
+A,aberto,JAABRC,C,-880070.1,2.156,20.31,2.16,0.0
+B,fonte,JAGUA,A,721621.7,1.768,33.69,,
+B,fonte,JAGUB,B,644537.6,1.579,22.62,,
+B,fonte,JAGUC,C,621733.7,1.523,44.51,,
+B,aberto,SSABRA,A,-1048314.9,2.568,23.68,2.57,0.0
+B,aberto,SSABRB,B,788907.9,1.932,23.27,1.93,0.0
+B,aberto,SSABRC,C,-881938.2,2.16,20.53,2.16,0.0

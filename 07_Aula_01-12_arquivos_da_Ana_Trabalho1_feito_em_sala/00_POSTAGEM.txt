@@ -1,0 +1,2 @@
+Post da Ana no Classroom com os arquivos feitos em sala na aula de 01/12 (aula em que o professor montou o Trabalho 1).
+stb65_1 = sistema original; stb65_2 = LT Ibiuna-Bateias reorganizada; stb65_3 = + disjuntor (energizacao do 2o circuito); stb65_4 = + chave/resistor (curto no meio da linha).

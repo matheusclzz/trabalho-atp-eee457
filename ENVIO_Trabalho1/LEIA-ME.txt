@@ -1,0 +1,20 @@
+Trabalho 1 - Transitorios na LT 500 kV Ibiuna-Bateias (STB-65)
+EEE457 - Transmissao de Energia Eletrica - 2026/2 - Prof. Antonio Carlos Siqueira de Lima
+
+Conteudo
+- Trabalho1_Transitorios_Ibiuna_Bateias.pdf / .docx : relatorio.
+- Anexo_simulacoes_ATP/ : arquivos de entrada do ATP (.atp) de cada caso e tabelas de resultados.
+    caso_A, caso_B          : corredor 2 x 500CST3 (transposicao no mesmo sentido / ciclos distintos)
+    caso_C_A, caso_C_B      : circuito duplo 500CDV4 (transposicao de A / de B)
+    caso_A_berg, caso_D     : Caso A com modelo Bergeron e Caso D (2 x 500CSH7, LPNE, Bergeron)
+  Em cada pasta:
+    T1_<caso>_I_030p0ms.atp : energizacao do circuito 1 por Bateias, fechamento em 30 ms (pior caso)
+    T1_<caso>_II_FTA.atp    : curto fase-terra na fase A no meio do circuito 1 e abertura em 120 ms
+    *_I_varredura.csv       : picos por no e fase para os 34 instantes de fechamento (20,0 a 36,5 ms)
+    *_I_resumo.csv, *_II_picos.csv : resumos usados nas tabelas do relatorio
+  comparativo.csv           : tabela comparativa de todos os casos (1 pu = 408 248 V de pico fase-terra)
+
+Como rodar
+- Solver: tpgigm.exe (atpmingw 2024). O tpbigm nao comporta a rede STB-65 completa (Lista 20).
+- Pela linha de comando: definir GNUDIR=<pasta do solver>\ e rodar  tpgigm.exe both <arquivo>.atp s -R
+- Os .atp contem a rede STB-65 completa com a LT 122-895 remodelada em 4 trechos LCC de 6 fases.

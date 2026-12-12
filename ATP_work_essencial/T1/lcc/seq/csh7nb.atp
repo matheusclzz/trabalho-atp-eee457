@@ -1,0 +1,14 @@
+BEGIN NEW DATA CASE
+LINE CONSTANTS
+METRIC
+  1 .375   .0666 4           2.959    -6.5    36.8    14.2  127.51    0.       6
+  2 .375   .0666 4           2.959      0.    36.8    14.2   64.06    0.       6
+  3 .375   .0666 4           2.959     6.5    36.8    14.2  127.51    0.       6
+  0   .5    .698 4            1.33    -15.    45.8   27.72
+  0   .5  4.1889 4            .914     15.    45.8   27.72
+BLANK CARD ENDING CONDUCTOR CARDS
+    1.E3       60.          111111111111         1.                 1
+BLANK CARD ENDING FREQUENCY CARDS
+BLANK CARD ENDING LINE CONSTANT
+BEGIN NEW DATA CASE
+BLANK

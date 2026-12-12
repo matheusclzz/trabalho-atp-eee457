@@ -1,0 +1,7 @@
+Close switch  "C1J2A "  to  "      "  after  2.00020000E-02  sec.
+Open  switch  "B0122B"  to  "VFIMB "  after  1.22440000E-01  sec.
+Open  switch  "B0895C"  to  "X0044C"  after  1.22500000E-01  sec.
+Open  switch  "B0895B"  to  "X0044B"  after  1.24020000E-01  sec.
+Open  switch  "B0895A"  to  "X0044A"  after  1.24324000E-01  sec.
+Open  switch  "B0122A"  to  "VFIMA "  after  1.24586000E-01  sec.
+Open  switch  "B0122C"  to  "VFIMC "  after  1.29562000E-01  sec.

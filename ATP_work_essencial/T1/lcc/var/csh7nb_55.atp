@@ -1,0 +1,26 @@
+BEGIN NEW DATA CASE
+JMARTI SETUP
+$ERASE
+BRANCH  IN_001OUT001IN_002OUT002IN_003OUT003IN_004OUT004IN_005OUT005IN_006OUT006
+LINE CONSTANTS
+METRIC
+  1 .375   .0666 4           2.959   -26.5    36.8    14.2  127.51    0.       6
+  2 .375   .0666 4           2.959    -20.    36.8    14.2   64.06    0.       6
+  3 .375   .0666 4           2.959   -13.5    36.8    14.2  127.51    0.       6
+  4 .375   .0666 4           2.959    13.5    36.8    14.2  127.51    0.       6
+  5 .375   .0666 4           2.959     20.    36.8    14.2   64.06    0.       6
+  6 .375   .0666 4           2.959    26.5    36.8    14.2  127.51    0.       6
+  0   .5    .698 4            1.33    -35.    45.8   27.72
+  0   .5  4.1889 4            .914     -5.    45.8   27.72
+  0   .5    .698 4            1.33      5.    45.8   27.72
+  0   .5  4.1889 4            .914     35.    45.8   27.72
+BLANK CARD ENDING CONDUCTOR CARDS
+    1.E3       60.                               55.                 1
+    1.E3       60.                               55.                 1
+    1.E3      0.01                               55.         8 10    1
+BLANK CARD ENDING FREQUENCY CARDS
+BLANK CARD ENDING LINE CONSTANT
+DEFAULT
+$PUNCH
+BEGIN NEW DATA CASE
+BLANK

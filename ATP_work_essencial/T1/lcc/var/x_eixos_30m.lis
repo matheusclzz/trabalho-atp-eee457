@@ -1,0 +1,98 @@
+   ---   25   cards of disk file read into card cache cells  1   onward.
+Alternative Transients Program (ATP), Salford 80386 translation.  All rights reserved by Can/Am user group of Portland, Oregon, USA.
+ Date (dd-mth-yy) and time of day (hh.mm.ss) = 12-Dec-26  14:18:13    Name of disk plot file is  x_eixos_30m.pl4
+Consult the 860-page ATP Rule Book of the Can/Am EMTP User Group in Portland,  Oregon, USA.  Source code date is 13 March 2019.
+Size of LABCOM tables = 345787 Kilobytes.  VARDIM List Sizes follow:   100K  120K  500K  20K  2000K  50K  200K
+ 2000K  10K  16K  3K  12K 1000K  2K 2000K  3200  360  1016 2000K 2000K  12K 1000K 2000K  36  240K 2000K  100K 2000K91170K  39  300K
+--------------------------------------------------+--------------------------------------------------------------------------------
+Descriptive interpretation of input data cards.   |  Input data card images are shown below, all 80 columns, character by character
+                                                  0         1         2         3         4         5         6         7         8
+                                                  012345678901234567890123456789012345678901234567890123456789012345678901234567890
+--------------------------------------------------+--------------------------------------------------------------------------------
+Comment card.   Card index = 1.                   |C data:x_eixos_30m.atp
+Marker card preceding new EMTP data case.         |BEGIN NEW DATA CASE
+Jose Marti`s line fitter.   PDT0 = 0.00000000E+00 |JMARTI SETUP
+Erase all of  0   cards in the punch buffer.      |$ERASE
+Pairs of A6 terminal node names for each phase.   |BRANCH  IN_001OUT001IN_002OUT002IN_003OUT003IN_004OUT004IN_005OUT005IN_006OUT006
+Compute overhead line constants.  Limit = 832     |LINE CONSTANTS
+Request for metric (not English) units.           |METRIC
+Line conductor card.  3.750E-01  6.660E-02     4  |  1 .375   .0666 4           2.959   -21.5    36.8    14.2  127.51    0.       6
+Line conductor card.  3.750E-01  6.660E-02     4  |  2 .375   .0666 4           2.959    -15.    36.8    14.2   64.06    0.       6
+Line conductor card.  3.750E-01  6.660E-02     4  |  3 .375   .0666 4           2.959    -8.5    36.8    14.2  127.51    0.       6
+Line conductor card.  3.750E-01  6.660E-02     4  |  4 .375   .0666 4           2.959     8.5    36.8    14.2  127.51    0.       6
+Line conductor card.  3.750E-01  6.660E-02     4  |  5 .375   .0666 4           2.959     15.    36.8    14.2   64.06    0.       6
+Line conductor card.  3.750E-01  6.660E-02     4  |  6 .375   .0666 4           2.959    21.5    36.8    14.2  127.51    0.       6
+Line conductor card.  5.000E-01  6.980E-01     4  |  0   .5    .698 4            1.33    -30.    45.8   27.72
+Line conductor card.  5.000E-01  4.189E+00     4  |  0   .5  4.1889 4            .914      0.    45.8   27.72
+Line conductor card.  5.000E-01  6.980E-01     4  |  0   .5    .698 4            1.33      0.    45.8   27.72
+Line conductor card.  5.000E-01  4.189E+00     4  |  0   .5  4.1889 4            .914     30.    45.8   27.72
+Blank card terminates  40  line-conductor cards.  |BLANK CARD ENDING CONDUCTOR CARDS
+Frequency card.  1.000E+03  6.000E+01  5.500E+01  |    1.E3       60.                               55.                 1
+
+Line conductor table after sorting and initial processing.
+ Table   Phase   Skin effect    Resistance   Reactance data specification     Diameter   Horizontal   Avg height   A10 name of
+   Row  Number        R-type    R (Ohm/km)   X-type      X(Ohm/km) or GMR     (  cm  )     X (mtrs)     Y (mtrs)   conductor
+     1       1        .37500        .06660        4               .000000      2.95900      -20.862       20.629
+     2       2        .37500        .06660        4               .000000      2.95900      -14.680       21.179
+     3       3        .37500        .06660        4               .000000      2.95900       -7.862       20.629
+     4       4        .37500        .06660        4               .000000      2.95900        9.138       20.629
+     5       5        .37500        .06660        4               .000000      2.95900       15.320       21.179
+     6       6        .37500        .06660        4               .000000      2.95900       22.138       20.629
+     7       1        .37500        .06660        4               .000000      2.95900      -22.138       20.629
+     8       1        .37500        .06660        4               .000000      2.95900      -22.775       21.733
+     9       1        .37500        .06660        4               .000000      2.95900      -22.138       22.838
+    10       1        .37500        .06660        4               .000000      2.95900      -20.862       22.838
+    11       1        .37500        .06660        4               .000000      2.95900      -20.225       21.733
+    12       2        .37500        .06660        4               .000000      2.95900      -15.320       21.179
+    13       2        .37500        .06660        4               .000000      2.95900      -15.641       21.733
+    14       2        .37500        .06660        4               .000000      2.95900      -15.320       22.288
+    15       2        .37500        .06660        4               .000000      2.95900      -14.680       22.288
+    16       2        .37500        .06660        4               .000000      2.95900      -14.359       21.733
+    17       3        .37500        .06660        4               .000000      2.95900       -9.138       20.629
+    18       3        .37500        .06660        4               .000000      2.95900       -9.775       21.733
+    19       3        .37500        .06660        4               .000000      2.95900       -9.138       22.838
+    20       3        .37500        .06660        4               .000000      2.95900       -7.862       22.838
+    21       3        .37500        .06660        4               .000000      2.95900       -7.225       21.733
+    22       4        .37500        .06660        4               .000000      2.95900        7.862       20.629
+    23       4        .37500        .06660        4               .000000      2.95900        7.225       21.733
+    24       4        .37500        .06660        4               .000000      2.95900        7.862       22.838
+    25       4        .37500        .06660        4               .000000      2.95900        9.138       22.838
+    26       4        .37500        .06660        4               .000000      2.95900        9.775       21.733
+    27       5        .37500        .06660        4               .000000      2.95900       14.680       21.179
+    28       5        .37500        .06660        4               .000000      2.95900       14.359       21.733
+    29       5        .37500        .06660        4               .000000      2.95900       14.680       22.288
+    30       5        .37500        .06660        4               .000000      2.95900       15.320       22.288
+    31       5        .37500        .06660        4               .000000      2.95900       15.641       21.733
+    32       6        .37500        .06660        4               .000000      2.95900       20.862       20.629
+    33       6        .37500        .06660        4               .000000      2.95900       20.225       21.733
+    34       6        .37500        .06660        4               .000000      2.95900       20.862       22.838
+    35       6        .37500        .06660        4               .000000      2.95900       22.138       22.838
+    36       6        .37500        .06660        4               .000000      2.95900       22.775       21.733
+    37       0        .50000        .69800        4               .000000      1.33000      -30.000       33.747
+    38       0        .50000       4.18890        4               .000000       .91400        0.000       33.747
+    39       0        .50000        .69800        4               .000000      1.33000        0.000       33.747
+
+------------------------------------------------------------------------------------------------------------------------------------
+ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/
+ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/
+------------------------------------------------------------------------------------------------------------------------------------
+You lose, fella.   The EMTP logic has detected an error condition, and is now going to terminate program execution.  The following
+message summarizes the circumstances leading to this situation.  Where an otherwise-unidentified data card is referred to, or where
+the "last" card is mentioned, it is the most recently read card of the input data that is meant.  The 80-column image of this card
+is generally the last one printed out prior to this termination message.  But possibly this last-read card has not yet been
+displayed, so a copy follows:
+ "    1.E3       60.                               55.                 1          "
+              KILL code number                Overlay number               Nearby statement number
+                         84                         25                               3026
+KILL = 84.   Two conductors of the  LINE CONSTANTS  data case now being solved have identical (x,y) geometrical positioning.
+Specifically, the just-printed conductor has the same coordinates as does conductor number  38   of the sorted input.   Such
+superposition of solid objects is illegal, of course.
+------------------------------------------------------------------------------------------------------------------------------------
+ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/
+ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/ERROR/
+------------------------------------------------------------------------------------------------------------------------------------
+
+Timing figures characterizing central processor (CP) solution speed.  ----------------------------   CP sec  Wait sec  Real sec
+
+                                                                                          Totals      0.016     0.000     0.016
+

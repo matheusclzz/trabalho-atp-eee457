@@ -1,0 +1,16 @@
+no,descricao,fase,pico_max_pu,t_fecha_ms,pico_min_pu,pico_medio_pu
+VFIM,C1 terminal aberto (Ibiuna),A,1.7829,24.0,1.4657,1.6236
+VFIM,C1 terminal aberto (Ibiuna),B,2.0241,30.0,1.3762,1.7194
+VFIM,C1 terminal aberto (Ibiuna),C,1.833,36.0,1.4039,1.582
+X0044,C1 terminal fonte (Bateias),A,1.2857,27.5,1.1731,1.2257
+X0044,C1 terminal fonte (Bateias),B,1.2767,26.0,1.1775,1.236
+X0044,C1 terminal fonte (Bateias),C,1.2822,22.0,1.1885,1.2374
+C1J2,C1 meio,A,1.7011,33.0,1.3401,1.5018
+C1J2,C1 meio,B,1.742,30.5,1.3263,1.543
+C1J2,C1 meio,C,1.7111,35.5,1.3527,1.4946
+C2J2,C2 meio (em operacao),A,1.3309,20.0,1.1779,1.2443
+C2J2,C2 meio (em operacao),B,1.3989,26.5,1.2005,1.3201
+C2J2,C2 meio (em operacao),C,1.376,34.5,1.1809,1.2797
+B0122,barra Ibiuna,A,1.2639,33.5,1.1095,1.1874
+B0122,barra Ibiuna,B,1.2535,30.5,1.1294,1.2006
+B0122,barra Ibiuna,C,1.2715,28.0,1.1253,1.1914

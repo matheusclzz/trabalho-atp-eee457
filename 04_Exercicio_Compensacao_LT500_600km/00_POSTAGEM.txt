@@ -1,0 +1,5 @@
+arquivo ATP sobre a compensação do circuito de 500kV com 600km de comprimento.
+No arquivo 01 temos 4 condutores rail, 100% de compensação em derivação e 60% de compensação em série
+No arquivo 02 temos 6 condutores rail, 100% de compensação série e em derivação (nesse caso é possível alimentar a carga de 1,5 Pc ) onde Pc é a potência característica do circuito sem compensação.
+Tentar identificar soluções de atender a essa carga com outros níveis de compensação.
+Até a próxima terça (01/12)

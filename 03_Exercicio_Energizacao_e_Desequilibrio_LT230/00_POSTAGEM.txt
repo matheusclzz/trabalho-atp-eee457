@@ -1,0 +1,2 @@
+arquivos sobre energização e desequilíbrio de linhas de transmissão durante o transitório e em regime permanente
+Para o arquivo enelts2.acp, colocar o disjuntor fechado em -1, ler o arquivo .lis de saída e obter as tensões fase-neutro e calcular as componentes de sequência de cada cenário. Tentar obter esses valores com as opções de medição do ATPDraw
