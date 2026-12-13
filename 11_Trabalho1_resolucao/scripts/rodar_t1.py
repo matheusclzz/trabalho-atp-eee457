@@ -50,6 +50,17 @@ CASOS = {
     "A_berg": dict(rot1=ROT_DIRETA, rot2=ROT_DIRETA, conds=lambda: corredor(torre_E3), tag="berg_corr_2xE3",
                    modelo="bergeron",
                    desc="Caso A (2 circ. 500CST3, mesmo sentido) com modelo Bergeron, referencia para o Caso D"),
+    # 13/12: sensibilidade do Caso C ao modelo de linha (o JMarti superestima a inducao no corredor CST3;
+    # confirma se a ordem C_A < C_B da inducao vem da transposicao ou do modelo).
+    "C_A_berg": dict(rot1=ROT_DIRETA, rot2=("CBA", "ACB", "BAC", "CBA"), conds=cdv4, tag="berg_cdv4",
+                     modelo="bergeron",
+                     desc="Caso C com transposicao de A (500CDV4) com modelo Bergeron (sensibilidade ao modelo)"),
+    "C_B_berg": dict(rot1=ROT_DIRETA, rot2=("CBA", "BAC", "ACB", "CBA"), conds=cdv4, tag="berg_cdv4",
+                     modelo="bergeron",
+                     desc="Caso C com transposicao de B (500CDV4) com modelo Bergeron (sensibilidade ao modelo)"),
+    "B_berg": dict(rot1=ROT_DIRETA, rot2=ROT_INVERSA, conds=lambda: corredor(torre_E3), tag="berg_corr_2xE3",
+                   modelo="bergeron",
+                   desc="Caso B (2 circ. 500CST3, ciclos distintos) com modelo Bergeron (sensibilidade ao modelo)"),
 }
 NOS_I = {"VFIM": "C1 terminal aberto (Ibiuna)", "X0044": "C1 terminal fonte (Bateias)",
          "C1J2": "C1 meio", "C2J2": "C2 meio (em operacao)", "B0122": "barra Ibiuna"}

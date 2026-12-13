@@ -1,0 +1,1 @@
+Caso B (2 circ. 500CST3, ciclos distintos) com modelo Bergeron (sensibilidade ao modelo)

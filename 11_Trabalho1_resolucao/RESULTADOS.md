@@ -374,3 +374,19 @@ Detalhes em `REVISAO_SIMULACOES_T1.md`. Resumo:
 - As 72 grandezas do `comparativo.csv` foram recalculadas dos `.pl4` por código independente (dif. ≤ 0,0005 pu). As tabelas do .docx batem com elas.
 - `prof_params.py`: corrigida a escala das mútuas de sequência zero (r0m/x0m tinham um fator 1000 a mais e b0m, outro fator 1000 a mais); CSV regenerado.
 - Corrigida acima a frase sobre a renomeação de fases do ATPDraw. A do Apêndice A do .docx fica para a revisão de texto.
+
+## Sensibilidade ao modelo de linha: B e C com Bergeron (13/12/2026)
+Motivo: revisão do Codex (ver `AVALIACAO_CODEX_T1.md`). Casos novos `B_berg`, `C_A_berg` e `C_B_berg` (`scripts/rodar_t1.py`), comparados em `sensibilidade_C_bergeron.csv`.
+- Indução de 60 Hz após a abertura (maior fase), JMarti → Bergeron:
+  - A: 0,019 → 0,010
+  - B: 0,009 → 0,011
+  - C_A: 0,031 → 0,031
+  - C_B: 0,068 → 0,065
+
+  No corredor, A e B se igualam com Bergeron. No circuito duplo, a duplicação com a transposição de B se confirma.
+- Teste de 55 km do CDV4 com Bergeron: 0,119 / 0,046 / 0,039. É próximo do JMarti (0,126 / 0,051 / 0,036): o defeito do JMarti é só das geometrias planas.
+- Regime de 60 Hz do C2 durante a falta: igual nos dois modelos (≤ 0,004 pu).
+- Picos:
+  - maiores picos: até 0,07 pu de diferença;
+  - circuito são durante a falta: até 0,12 pu;
+  - carga residual: até 0,30 pu (C_B, fase C).

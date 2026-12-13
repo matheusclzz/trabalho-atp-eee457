@@ -7,6 +7,7 @@ Conteudo
     caso_A, caso_B          : corredor 2 x 500CST3 (transposicao no mesmo sentido / ciclos distintos)
     caso_C_A, caso_C_B      : circuito duplo 500CDV4 (transposicao de A / de B)
     caso_A_berg, caso_D     : Caso A com modelo Bergeron e Caso D (2 x 500CSH7, LPNE, Bergeron)
+    caso_B_berg, caso_C_A_berg, caso_C_B_berg : casos B e C refeitos com Bergeron (sensibilidade ao modelo de linha)
   Em cada pasta:
     T1_<caso>_I_030p0ms.atp : energizacao do circuito 1 por Bateias, fechamento em 30 ms (pior caso)
     T1_<caso>_II_FTA.atp    : curto fase-terra na fase A no meio do circuito 1 e abertura em 120 ms
@@ -16,6 +17,7 @@ Conteudo
                               T1_casoA_I.acp (item I) e T1_casoA_II.acp (item II), os .atp gerados pelo
                               ATPDraw, o LCC de 6 fases (corr_2xE3.alc) e a comparacao com o script
                               (validacao_atpdraw_*.csv). Rodar pelo ATPDraw com F2 (solver tpgigm em F10).
+  sensibilidade_C_bergeron.csv : JMarti x Bergeron nos casos A, B e C
   comparativo.csv           : tabela comparativa de todos os casos (1 pu = 408 248 V de pico fase-terra)
 
 Como rodar

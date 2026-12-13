@@ -30,3 +30,8 @@ Relatório corrigido: `Trabalho1_Transitorios_Ibiuna_Bateias.docx` (nesta pasta)
   2. Limitações: novo item sobre a versão do STB-65 (Classroom × GitHub, UHE Machadinho −5%, picos ≤ 0,008 pu).
   3. Seção 9: frase com o regime de 60 Hz do circuito são (durante a falta: fase B 1,12–1,28 pu, fase C 1,26–1,34 pu; após a abertura: 1,03–1,07 pu), de c2_regime_60hz.csv.
 - O PDF da ENVIO foi regenerado pelo LibreOffice; depois de preencher os nomes do grupo, gerar o PDF final pelo Word.
+
+## Rodada 4 (chat, 13/12/2026): resposta à AVALIACAO_CODEX_T1.md
+Aceitos e aplicados no .docx (pasta 11 e ENVIO_Trabalho1): itens 1–4, 5 (linha "antes da falta" nas Tabelas 8, 10 e 12), 6, 7, 8 e 9–12 da seção Bergeron.
+Além do pedido, a conclusão "no corredor, B reduz a indução" também foi corrigida onde aparecia fora da seção 9: abertura da Seção 6, fim da 6.2, abertura da Seção 7 ("ao contrário do corredor") e Seção 4 ("reprovou o JMarti apenas na 2×500CSH7" → também na fase B da 2×500CST3). Tabela 11: JMarti do circuito duplo atualizado para 0,126 / 0,051 / 0,036.
+Correção da nota da Rodada 2: o 1,2649 vinha do .pl4 de C_B anterior à rodada com R do Rail = 0,0673; no .pl4 atual, VFIM fase C em 140–160 ms = 1,2657 → 1,27. O relatório está certo.
