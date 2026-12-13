@@ -349,7 +349,7 @@ Mesmo procedimento do T2: o caso foi montado à mão no ATPDraw 7.8, rodado com 
   - os LCCs L012a–d (circuito 1) viraram **LCCs de 6 fases**, com o corredor 2×500CST3 colado na aba Data. São 28 condutores: 24 subcondutores Gannet + 4 para-raios, os dados de `lcc_corr_2xE3.txt`, exportados como `corr_2xE3.alc`. Os comprimentos são 55/110/110/55 km, JMarti com os mesmos ajustes da Ana;
   - os LCCs L013a–d (circuito 2) e as transposições deles foram apagados. O circuito 2 passou a usar as fases 4–6 dos mesmos LCCs, com cópias das transposições do circuito 1 (mesmo sentido, como pede o caso A).
 - **Conferência do LCC:** o `.pch` que o ATPDraw gerou para o trecho de 55 km é **idêntico linha a linha** ao `corr_2xe3_55km_6f.pch` do script (158 linhas).
-- **Renomeação de fases do ATPDraw:** ao fechar o laço B0895 → circuito 2 → B0122, o ATPDraw renomeou as fases da rede inteira, incluindo fontes e transformadores: A do relatório = C no ATPDraw, B = A, C = B. A rede é fisicamente a mesma; só os rótulos mudam. Por isso a chave de curto aparece na "fase C" no diálogo do ATPDraw, que é a fase A do relatório. `scripts/validar_atpdraw_t1.py` identifica essa correspondência pelo ângulo das fontes.
+- **Renomeação de fases do ATPDraw:** ao fechar o laço B0895 → circuito 2 → B0122, o ATPDraw renomeou as fases da rede inteira, incluindo fontes e transformadores: A do relatório = C no ATPDraw, B = A, C = B. A renomeação é consistente em fontes, transformadores e cargas. Nas demais linhas transpostas da rede, porém, ela gira a posição física das fases na torre (93 trechos de 31 linhas), o que muda o regime em até 0,26% em barras distantes; nos picos da LT 122–895, a diferença é de 0,0004 pu (corrigido na revisão de 13/12). Por isso a chave de curto aparece na "fase C" no diálogo do ATPDraw, que é a fase A do relatório. `scripts/validar_atpdraw_t1.py` identifica essa correspondência pelo ângulo das fontes.
 - **Item I:** disjuntor de Bateias fecha os 3 polos em 30 ms, o pior caso da varredura. `atpdraw/T1_casoA_I.acp`.
 - **Item II:**
   - disjuntores de Bateias e de Ibiúna fechados desde o início, com ordem de abertura em 120 ms;
@@ -364,3 +364,13 @@ Mesmo procedimento do T2: o caso foi montado à mão no ATPDraw 7.8, rodado com 
 - **Arquivos** em `atpdraw/`: `.acp`, `.atp`, `.lis` e `.wmf` dos dois itens. Os `.pl4` ficam em `C:\ATP\work\T1\atpdraw\`.
 - **Não montados no ATPDraw:** casos B, C e D. Eles usam o mesmo montador validado aqui.
 - **Relatório (13/12, a pedido do Matheus):** incluí no `.docx` o **Apêndice A, "Montagem do Caso A no ATPDraw"**, com as Figuras A1–A6 e a Tabela A1. Acrescentei também uma frase no fim da seção 4, que remete ao apêndice, e a menção às pastas `atpdraw`/`figuras_atpdraw` na seção 11. Nenhum outro texto, figura ou tabela mudou, e as numerações existentes ficaram iguais. O relatório passou de 12 para 16 páginas. O backup do `.docx` anterior está em `C:\ATP\work\T1\atpdraw\Trabalho1_backup_antes_atpdraw.docx`. Atualizei também `ENVIO_Trabalho1`: `.docx`, `.pdf` (gerado pelo Word), `LEIA-ME.txt` e a nova pasta `Anexo_simulacoes_ATP/atpdraw_caso_A`.
+
+## 13/12/2026 — Revisão das simulações (Claude Code)
+
+Detalhes em `REVISAO_SIMULACOES_T1.md`. Resumo:
+- Os 12 `.atp` foram auditados (`auditoria_atp.md`): transposições, comprimentos, chaves e instantes conferem, e a rede é idêntica ao `stb65_3`.
+- A rede base é idêntica ao `stb65_1` postado no Classroom. O `stb65.acp` do GitHub difere só na fonte G0013 (−5%), com efeito de no máximo 0,008 pu nos picos do Caso A.
+- O Ferranti simulado bate com 1/cos(βl) com diferença abaixo de 1%.
+- As 72 grandezas do `comparativo.csv` foram recalculadas dos `.pl4` por código independente (dif. ≤ 0,0005 pu). As tabelas do .docx batem com elas.
+- `prof_params.py`: corrigida a escala das mútuas de sequência zero (r0m/x0m tinham um fator 1000 a mais e b0m, outro fator 1000 a mais); CSV regenerado.
+- Corrigida acima a frase sobre a renomeação de fases do ATPDraw. A do Apêndice A do .docx fica para a revisão de texto.

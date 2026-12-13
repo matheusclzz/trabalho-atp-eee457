@@ -113,8 +113,9 @@ def calcular(nome):
            "r1": c1["z1"].real, "x1": c1["z1"].imag, "b1": c1["y1"].imag * 1e6,
            "r0": c1["z0"].real, "x0": c1["z0"].imag, "b0": c1["y0"].imag * 1e6}
     if ncirc == 2:
-        out.update(r0m=r["M0"][0, 1].real * 1000, x0m=r["M0"][0, 1].imag * 1000,
-                   b0m=r["N0"][0, 1].imag * 1e9)
+        # M0 ja sai em ohm/km e N0 em S/km (como z1/y1); antes havia um fator 1000 / 1e9 a mais (corrigido 13/12)
+        out.update(r0m=r["M0"][0, 1].real, x0m=r["M0"][0, 1].imag,
+                   b0m=r["N0"][0, 1].imag * 1e6)
     return out, (Z, Y, x, y, p, nb)
 
 

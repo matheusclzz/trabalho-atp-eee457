@@ -83,6 +83,7 @@ Solver pela linha de comando: definir `GNUDIR=C:\ATP\solver\` e rodar `tpgigm.ex
 ## 7. Pendências e próximos passos
 
 **T1 — caça a erros (em ordem de prioridade):**
+0. **Revisão das simulações de 13/12 concluída:** ver `11_Trabalho1_resolucao/REVISAO_SIMULACOES_T1.md`. Os itens 1 a 3 abaixo foram feitos e estão OK.
 1. Comparar o regime permanente do `repo_EEE457/sistema_teste/STB65/stb65.acp` (o "original" do professor, com as tensões de barra) com o caso base (stb65_2/3). Os dois têm os mesmos componentes, mas os ajustes JMarti diferem. **Ainda não foi feito.** Se as tensões de barra divergirem, é problema sério.
 2. Conferir em cada `.atp` de `caso_*` que a falta e os disjuntores estão nos nós e instantes declarados.
 3. Conferir à mão o Ferranti de regime (~1,2 pu no terminal aberto).

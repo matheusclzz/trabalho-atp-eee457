@@ -22,3 +22,11 @@ Relatório corrigido: `Trabalho1_Transitorios_Ibiuna_Bateias.docx` (nesta pasta)
 - Todos os picos do .docx foram conferidos automaticamente contra o comparativo.csv: sem divergência.
 - Fonte oficial do texto: o .docx desta pasta. O rascunho do Docs está coerente nos números, mas não tem fundamentos, figuras de C e D, gráfico comparativo nem a limitação dos reatores.
 - Pendente para o Claude Code: atualizar as seções antigas do RESULTADOS.md (ou mantê-lo só como diário, com o aviso no fim).
+
+## Rodada 3 (chat, 13/12/2026): resposta à REVISAO_SIMULACOES_T1.md
+- Revisão das simulações aceita (auditoria dos 12 .atp, recálculo dos 72 números, Ferranti, comparação com o STB-65 do Classroom e do GitHub).
+- Aplicado no .docx (pasta 11 e ENVIO_Trabalho1), editando a versão com o Apêndice A:
+  1. Apêndice A: a frase "A rede é fisicamente a mesma; só os rótulos mudam." foi trocada pelo texto proposto (renomeação consistente em fontes/transformadores/cargas; nas linhas transpostas equivale a girar as fases na torre; regime ≤ 0,3% em barras distantes; picos da LT 122–895 com 0,0004 pu).
+  2. Limitações: novo item sobre a versão do STB-65 (Classroom × GitHub, UHE Machadinho −5%, picos ≤ 0,008 pu).
+  3. Seção 9: frase com o regime de 60 Hz do circuito são (durante a falta: fase B 1,12–1,28 pu, fase C 1,26–1,34 pu; após a abertura: 1,03–1,07 pu), de c2_regime_60hz.csv.
+- O PDF da ENVIO foi regenerado pelo LibreOffice; depois de preencher os nomes do grupo, gerar o PDF final pelo Word.
