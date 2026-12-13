@@ -1,0 +1,10 @@
+no,descricao,fase_relatorio,fase_rotulo_atpdraw,pico_atpdraw_pu,pico_script_pu,diferenca_pu
+VFIM,C1 terminal aberto (Ibiuna),A,C,1.3475,1.3476,-0.0001
+VFIM,C1 terminal aberto (Ibiuna),B,A,1.8942,1.8941,0.0002
+VFIM,C1 terminal aberto (Ibiuna),C,B,1.4667,1.4665,0.0002
+B0122,barra Ibiuna,A,C,1.0475,1.0479,-0.0004
+B0122,barra Ibiuna,B,A,1.0769,1.0772,-0.0003
+B0122,barra Ibiuna,C,B,1.0408,1.0405,0.0003
+B0895,barra Bateias,A,C,1.1284,1.1285,-0.0001
+B0895,barra Bateias,B,A,1.1862,1.1861,0.0001
+B0895,barra Bateias,C,B,1.1807,1.1808,-0.0002

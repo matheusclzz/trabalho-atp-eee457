@@ -1,5 +1,7 @@
 # HANDOFF — Trabalhos ATP (EEE457 Transmissão de Energia Elétrica, UFRJ 2026/2)
 
+> **Atualização de 12/12/2026 (noite):** o Trabalho 2 foi concluído e revisado. O relatório está em `ENVIO_Trabalho2/`. **Para o T2, leia `HANDOFF_T2.md`.** Este arquivo continua valendo para o T1 e, no T2, só para o ambiente (seção 3), as armadilhas do ATP (seção 5) e as regras (seção 8). As menções abaixo a "T2 não iniciado" ficaram desatualizadas.
+
 Leia este arquivo inteiro antes de fazer qualquer coisa. Ele foi escrito para uma IA (ou pessoa) que não participou do trabalho e precisa continuar dele sem refazer nada.
 
 Professor: Antonio Carlos Siqueira de Lima. GitHub da disciplina: `acslima/EEE457` (cópia local em `08_Github_da_disciplina/repo_EEE457`).
@@ -11,7 +13,7 @@ Professor: Antonio Carlos Siqueira de Lima. GitHub da disciplina: `acslima/EEE45
 | Trabalho 1 — Transitórios na LT 500 kV Ibiúna–Bateias | qua 16/12, 23:59 | **Simulado, validado e com relatório pronto.** Fase atual: caça a erros. |
 | Trabalho 2 — Análise de desempenho de um circuito de 500 kV | sex 18/12, 23:59 | **Não iniciado.** O circuito do grupo ainda não foi definido. |
 
-Relatório oficial do Trabalho 1: `11_Trabalho1_resolucao/Trabalho1_Transitorios_Ibiuna_Bateias.docx` (12 páginas). Existe também um rascunho no Claude Docs; ele é secundário e pode estar defasado. **O .docx é a fonte da verdade.** Falta pôr os nomes do grupo na capa.
+Relatório oficial do Trabalho 1: `11_Trabalho1_resolucao/Trabalho1_Transitorios_Ibiuna_Bateias.docx` (16 páginas; o Apêndice A traz a montagem do Caso A no ATPDraw). Existe também um rascunho no Claude Docs; ele é secundário e pode estar defasado. **O .docx é a fonte da verdade.** Falta pôr os nomes do grupo na capa.
 
 ## 2. Mapa das pastas
 

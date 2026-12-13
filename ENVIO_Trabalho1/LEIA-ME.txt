@@ -12,6 +12,10 @@ Conteudo
     T1_<caso>_II_FTA.atp    : curto fase-terra na fase A no meio do circuito 1 e abertura em 120 ms
     *_I_varredura.csv       : picos por no e fase para os 34 instantes de fechamento (20,0 a 36,5 ms)
     *_I_resumo.csv, *_II_picos.csv : resumos usados nas tabelas do relatorio
+    atpdraw_caso_A          : Caso A montado na interface do ATPDraw 7.8 (Apendice A do relatorio):
+                              T1_casoA_I.acp (item I) e T1_casoA_II.acp (item II), os .atp gerados pelo
+                              ATPDraw, o LCC de 6 fases (corr_2xE3.alc) e a comparacao com o script
+                              (validacao_atpdraw_*.csv). Rodar pelo ATPDraw com F2 (solver tpgigm em F10).
   comparativo.csv           : tabela comparativa de todos os casos (1 pu = 408 248 V de pico fase-terra)
 
 Como rodar

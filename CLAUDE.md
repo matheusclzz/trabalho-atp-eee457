@@ -1,3 +1,5 @@
+> **Trabalho 2 (12/12/2026): leia `CLAUDE_T2.md` — instruções completas do T2 (LT Poços de Caldas–Itajubá), incluindo a regra de consultar o GitHub do professor a cada sessão.**
+
 > **Atualização 12/12/2026: leia primeiro `HANDOFF.md`.** Ele descreve o estado atual e substitui as etapas abaixo, que ficam só como histórico.
 
 # Contexto para o Claude Code — Trabalho ATP (EEE457, UFRJ)

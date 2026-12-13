@@ -339,3 +339,28 @@ A "CA induzida no fim" citada nas seções acima estava contaminada pela deriva 
    - C_A, C_B e D foram rodados de novo: os picos mudaram no máximo 0,001 pu.
    - r1 passou para 0,0179 (CDV4) e 0,0119 (CSH7), contra 0,0176 e 0,0118 na EPE.
 4. **Feixes de 6 subcondutores da 500CSH7:** são exatamente o "feixe elíptico" do aplicativo do professor (laterais a = 1,05 m, b = 1,50 m; central a = 0,48 m, b = 0,80 m).
+
+## 13/12/2026 — Caso A montado na interface do ATPDraw (prints para o relatório)
+
+Mesmo procedimento do T2: o caso foi montado à mão no ATPDraw 7.8, rodado com F2 (solver `tpgigm`) e conferido contra o `.atp` gerado por script.
+
+- **Ponto de partida:** cópia do `stb65_3.acp` da Ana (`C:\ATP\work\T1\atpdraw\`). O original da pasta 07 não foi alterado.
+- **LT 122–895:**
+  - os LCCs L012a–d (circuito 1) viraram **LCCs de 6 fases**, com o corredor 2×500CST3 colado na aba Data. São 28 condutores: 24 subcondutores Gannet + 4 para-raios, os dados de `lcc_corr_2xE3.txt`, exportados como `corr_2xE3.alc`. Os comprimentos são 55/110/110/55 km, JMarti com os mesmos ajustes da Ana;
+  - os LCCs L013a–d (circuito 2) e as transposições deles foram apagados. O circuito 2 passou a usar as fases 4–6 dos mesmos LCCs, com cópias das transposições do circuito 1 (mesmo sentido, como pede o caso A).
+- **Conferência do LCC:** o `.pch` que o ATPDraw gerou para o trecho de 55 km é **idêntico linha a linha** ao `corr_2xe3_55km_6f.pch` do script (158 linhas).
+- **Renomeação de fases do ATPDraw:** ao fechar o laço B0895 → circuito 2 → B0122, o ATPDraw renomeou as fases da rede inteira, incluindo fontes e transformadores: A do relatório = C no ATPDraw, B = A, C = B. A rede é fisicamente a mesma; só os rótulos mudam. Por isso a chave de curto aparece na "fase C" no diálogo do ATPDraw, que é a fase A do relatório. `scripts/validar_atpdraw_t1.py` identifica essa correspondência pelo ângulo das fontes.
+- **Item I:** disjuntor de Bateias fecha os 3 polos em 30 ms, o pior caso da varredura. `atpdraw/T1_casoA_I.acp`.
+- **Item II:**
+  - disjuntores de Bateias e de Ibiúna fechados desde o início, com ordem de abertura em 120 ms;
+  - curto FT por splitter + chave monofásica aterrada, na junção dos trechos b e c (165 km), em 20 ms;
+  - Tmax = 250 ms. Arquivo: `atpdraw/T1_casoA_II.acp`.
+- **Validação** (`validacao_atpdraw_I.csv` e `validacao_atpdraw_II.csv`): picos em VFIM, B0122 e B0895, ATPDraw × script, com **diferença máxima de 0,0004 pu nos dois itens**. Item I: 1,894 pu na fase B do terminal aberto. Item II: 1,792 pu na fase B em Ibiúna. Formas de onda sobrepostas em `figuras_atpdraw/fig_atpdraw_x_script.png`.
+- **Figuras** (`figuras_atpdraw/`):
+  - `fig_atpdraw_I_circuito.png` e `fig_atpdraw_II_circuito.png`: metafile do ATPDraw;
+  - `fig_atpdraw_*_tela_rede_LT.png`: tela com a barra 895 e a LT;
+  - `fig_atpdraw_lcc_model.png`, `fig_atpdraw_lcc_data_1.png` e `fig_atpdraw_lcc_data_2.png` (28 linhas), `fig_atpdraw_lcc_nodes.png`;
+  - `fig_atpdraw_I_disjuntor.png` e `fig_atpdraw_II_chave_curto.png`.
+- **Arquivos** em `atpdraw/`: `.acp`, `.atp`, `.lis` e `.wmf` dos dois itens. Os `.pl4` ficam em `C:\ATP\work\T1\atpdraw\`.
+- **Não montados no ATPDraw:** casos B, C e D. Eles usam o mesmo montador validado aqui.
+- **Relatório (13/12, a pedido do Matheus):** incluí no `.docx` o **Apêndice A, "Montagem do Caso A no ATPDraw"**, com as Figuras A1–A6 e a Tabela A1. Acrescentei também uma frase no fim da seção 4, que remete ao apêndice, e a menção às pastas `atpdraw`/`figuras_atpdraw` na seção 11. Nenhum outro texto, figura ou tabela mudou, e as numerações existentes ficaram iguais. O relatório passou de 12 para 16 páginas. O backup do `.docx` anterior está em `C:\ATP\work\T1\atpdraw\Trabalho1_backup_antes_atpdraw.docx`. Atualizei também `ENVIO_Trabalho1`: `.docx`, `.pdf` (gerado pelo Word), `LEIA-ME.txt` e a nova pasta `Anexo_simulacoes_ATP/atpdraw_caso_A`.
