@@ -1,0 +1,47 @@
+Figuras do relatorio do Trabalho 1 (extraidas do .docx, na ordem em que aparecem).
+Figuras A3, A4 e A5 tem duas imagens lado a lado (a = esquerda/primeira, b = direita/segunda).
+
+fig01_casoA_I_varredura.png
+    Figura 1. Caso A-I: pico de tensão por fase em função do instante de fechamento. À esquerda, o terminal aberto (Ibiúna); à direita, o terminal fonte (Bateias).
+
+fig02_casoA_II_formas_de_onda.png
+    Figura 2. Caso A-II: tensões nos terminais do circuito 1 (lado linha), na barra de Ibiúna e no meio do circuito 2, e corrente de falta. Curto em 20 ms; ordem de abertura em 120 ms; a fase em falta abre em 124–125 ms.
+
+fig03_casoC_B_II_formas_de_onda.png
+    Figura 3. Caso C-II com a transposição de B: tensões nos terminais do circuito 1, na barra de Ibiúna e no meio do circuito 2, e corrente de falta.
+
+fig04_casoD_I_varredura.png
+    Figura 4. Caso D-I: pico de tensão por fase em função do instante de fechamento.
+
+fig05_casoD_II_formas_de_onda.png
+    Figura 5. Caso D-II: tensões nos terminais do circuito 1, na barra de Ibiúna e no meio do circuito 2, e corrente de falta.
+
+fig06_comparativo_picos.png
+    Figura 6. Maiores picos por caso (maior valor entre as fases). Os casos à direita da linha pontilhada usam o modelo Bergeron e se comparam entre si.
+
+figA1_atpdraw_circuito_item_I.png
+    Figura A1. Caso A, item I, no ATPDraw: disjuntor de Bateias, os quatro LCC de 6 fases com as transposições (circuito 1 em vermelho, circuito 2 em preto) e o terminal aberto de Ibiúna (VFIM).
+
+figA2_atpdraw_circuito_item_II.png
+    Figura A2. Caso A, item II, no ATPDraw: disjuntores nas duas pontas do circuito 1 e curto fase-terra no meio da LT.
+
+figA3a_atpdraw_lcc_model.png
+    Figura A3. LCC de 6 fases (trecho d, 55 km): aba Model, com o modelo JMarti e ρ = 1000 Ω·m, e aba Nodes, com os nós de entrada e saída dos dois circuitos.
+
+figA3b_atpdraw_lcc_nodes.png
+    Figura A3. LCC de 6 fases (trecho d, 55 km): aba Model, com o modelo JMarti e ρ = 1000 Ω·m, e aba Nodes, com os nós de entrada e saída dos dois circuitos.
+
+figA4a_atpdraw_lcc_data_1a14.png
+    Figura A4. Aba Data do LCC: linhas 1 a 14 e 15 a 28. Subcondutores Gannet (fases 1 a 6) e para-raios (fase 0), com alturas na torre e no meio do vão.
+
+figA4b_atpdraw_lcc_data_15a28.png
+    Figura A4. Aba Data do LCC: linhas 1 a 14 e 15 a 28. Subcondutores Gannet (fases 1 a 6) e para-raios (fase 0), com alturas na torre e no meio do vão.
+
+figA5a_atpdraw_disjuntor_item_I.png
+    Figura A5. À esquerda, o disjuntor de Bateias do item I (fecha em 30 ms). À direita, a chave de curto do item II (fecha em 20 ms); a fase C do ATPDraw é a fase A deste relatório.
+
+figA5b_atpdraw_chave_curto_item_II.png
+    Figura A5. À esquerda, o disjuntor de Bateias do item I (fecha em 30 ms). À direita, a chave de curto do item II (fecha em 20 ms); a fase C do ATPDraw é a fase A deste relatório.
+
+figA6_atpdraw_x_script.png
+    Figura A6. Tensão no terminal de Ibiúna do circuito 1: ATPDraw (tracejado) e .atp gerado por script (faixa clara), nos itens I e II.
