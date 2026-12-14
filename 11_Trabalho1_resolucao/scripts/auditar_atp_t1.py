@@ -25,6 +25,10 @@ CASOS = {
     "C_B": (ROT_DIRETA, ("CBA", "BAC", "ACB", "CBA"), "cdv4", "JMarti"),
     "A_berg": (ROT_DIRETA, ROT_DIRETA, "berg_corr_2xe3", "Bergeron"),
     "D": (ROT_DIRETA, ROT_DIRETA, "berg_corr_2xcsh7", "Bergeron"),
+    # sensibilidade ao modelo (13/12/2026)
+    "B_berg": (ROT_DIRETA, ROT_INVERSA, "berg_corr_2xe3", "Bergeron"),
+    "C_A_berg": (ROT_DIRETA, ("CBA", "ACB", "BAC", "CBA"), "berg_cdv4", "Bergeron"),
+    "C_B_berg": (ROT_DIRETA, ("CBA", "BAC", "ACB", "CBA"), "berg_cdv4", "Bergeron"),
 }
 
 

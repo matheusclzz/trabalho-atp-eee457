@@ -45,3 +45,15 @@ figA5b_atpdraw_chave_curto_item_II.png
 
 figA6_atpdraw_x_script.png
     Figura A6. Tensão no terminal de Ibiúna do circuito 1: ATPDraw (tracejado) e .atp gerado por script (faixa clara), nos itens I e II.
+
+--- Figuras novas (13/12/2026), exportadas dos projetos do ATPDraw entregues; ainda nao estao no Word ---
+Sugestao de ordem no Apendice A: A0 antes da A1; A1b logo apos a A1; A2b logo apos a A2.
+
+figA0_atpdraw_rede_STB65_completa.png
+    Rede STB-65 completa no ATPDraw (Caso A, item I), com as 65 barras, a Area 1 (Sudeste) e a Area 2 (Sul). O retangulo azul marca a LT Ibiuna (122)-Bateias (895) modelada neste trabalho.
+
+figA1b_atpdraw_ligacao_barras_item_I.png
+    Caso A, item I: ligacao da LT a rede. O circuito 1 (vermelho, energizado) sai da barra 895 Bateias pelo disjuntor e termina aberto em Ibiuna (VFIM). O circuito 2 liga as barras 895 Bateias e 122 Ibiuna.
+
+figA2b_atpdraw_ligacao_barras_item_II.png
+    Caso A, item II: ligacao da LT a rede, com os disjuntores do circuito 1 em Bateias e em Ibiuna (abertura em 120 ms) e o curto fase-terra no meio da linha. O circuito 2 liga as barras 895 Bateias e 122 Ibiuna.

@@ -1,0 +1,12 @@
+  DIVERGE Tabela 7. A aberto, pior fase C: Word 1.86, exato 1.85479
+  DIVERGE Tabela 7. B aberto, média fase C: Word 1.64, exato 1.63483
+  DIVERGE Tabela 8. A C2 abertura fase C: Word 1.27, exato 1.26487
+  DIVERGE Tabela 8. B 60 Hz fase B: Word 0.006, exato 0.00653
+  DIVERGE Tabela 10. C_A Bateias abertura fase A: Word 0.59, exato 0.58454
+  DIVERGE Tabela 10. C_A 60 Hz fase A: Word 0.009, exato 0.00849
+  DIVERGE Tabela 12. A_berg induzida antes fase A: Word 0.007, exato 0.00753
+  DIVERGE Tabela 12. D induzida antes fase A: Word 0.009, exato 0.00846
+  DIVERGE Tabela 12. A_berg C2 antes fase B: Word 1.08, exato 1.07483
+  DIVERGE Tabela 12. A_berg C2 durante fase C: Word 1.37, exato 1.36452
+  DIVERGE Tabela 12. A_berg 60 Hz fase A: Word 0.004, exato 0.00454
+252 numeros conferidos, 11 divergencias
